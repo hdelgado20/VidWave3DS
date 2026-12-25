@@ -6,11 +6,13 @@ Antes de instalar el programa, asegúrate de tener la consola liberada (preferib
 1. Descarga VidWave3ds.cia
 2. Ponlo en la raíz de tu tarjeta SD o en la carpeta cias
 3. Usa FBI o 3DS-DL para instalar el programa
+
 ¡Y ya tendrías VidWave en tu Nintendo 3ds!
 ## Instalacion .3dsx
 1. Descarga VidWave3ds.3dsx
 2. Ponlo en la carpeta 3ds de tu tarjeta SD
 3. Inicia Homebrew Launcher y ejecuta el programa desde ahí
+
 ¡Y ya tendrías VidWave en tu Nintendo 3ds!
 
 # ENG
@@ -21,9 +23,11 @@ Before installing the software, make sure your 3DS is hacked (Luma preferably) a
 1. Download VidWave3ds.cia
 2. Put the file on the SD card on in the cias folder
 3. Use FBI or 3DS-DL to install the software
+
 And now you have VidWave on your Nintendo 3ds!
 ## Instalacion .3dsx
 1. Download VidWave3ds.3dsx
 2. Put the file on your 3ds folder od your SD card
 3. Start Homebrew Launcher and execute the software from there
+
 And now you have VidWave on your Nintendo 3ds!
